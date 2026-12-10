@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VaxCare | Admin Panel</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">VaxCare <span>Admin</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <button id="logout-btn">Logout</button>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <div>
+            <h1>Admin Dashboard</h1>
+            <p id="admin-name">Welcome, Admin</p>
+        </div>
+        <p>Manage appointments, vaccines and vaccination records.</p>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <h3>Total Appointments</h3>
+            <p id="total-count">0</p>
+        </div>
+        <div class="stat-card pending">
+            <h3>Pending</h3>
+            <p id="pending-count">0</p>
+        </div>
+        <div class="stat-card confirmed">
+            <h3>Confirmed</h3>
+            <p id="confirmed-count">0</p>
+        </div>
+        <div class="stat-card completed">
+            <h3>Completed</h3>
+            <p id="completed-count">0</p>
+        </div>
+    </section>
+
+    <!-- Appointment management -->
+    <section class="panel-section">
+        <div class="section-heading">
+            <h2>Patient Appointments</h2>
+            <button id="refresh-btn" class="primary-btn">Refresh</button>
+        </div>
+
+        <p id="appointment-message" class="message"></p>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Patient</th>
+                        <th>Phone</th>
+                        <th>Vaccine</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="appointment-table">
+                    <tr><td colspan="7">Loading appointments...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Vaccine management -->
+    <section class="panel-section">
+        <div class="section-heading">
+            <h2>Vaccine Management</h2>
+            <button id="add-vaccine-btn" class="primary-btn">+ Add Vaccine</button>
+        </div>
+
+        <p id="vaccine-message" class="message"></p>
+
+        <form id="vaccine-form" class="vaccine-form" hidden>
+            <h3 id="form-heading">Add New Vaccine</h3>
+            <input type="hidden" id="vaccine-id">
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="vaccine-name">Vaccine Name</label>
+                    <input type="text" id="vaccine-name"
+                           placeholder="Enter vaccine name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="eligible-group">Eligible Group</label>
+                    <input type="text" id="eligible-group"
+                           placeholder="Example: Infants, Adults">
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="vaccine-description">Description</label>
+                    <textarea id="vaccine-description"
+                              placeholder="Enter vaccine description" required></textarea>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="dose-information">Dose Information</label>
+                    <textarea id="dose-information"
+                              placeholder="Enter dose information"></textarea>
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" id="save-vaccine-btn" class="primary-btn">
+                    Save Vaccine
+                </button>
+                <button type="button" id="cancel-form-btn" class="secondary-btn">
+                    Cancel
+                </button>
+            </div>
+        </form>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Vaccine</th>
+                        <th>Description</th>
+                        <th>Eligible Group</th>
+                        <th>Dose Information</th>
+                        <th>Availability</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="vaccine-table">
+                    <tr><td colspan="6">Loading vaccines...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Vaccination record management -->
+    <section class="panel-section">
+        <div class="section-heading">
+            <h2>Vaccination Records</h2>
+        </div>
+
+        <p id="record-message" class="message"></p>
+
+        <form id="record-form" class="vaccine-form">
+            <h3>Record a Vaccination</h3>
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="record-patient">Patient</label>
+                    <select id="record-patient" required>
+                        <option value="">Loading patients...</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="record-vaccine">Vaccine</label>
+                    <select id="record-vaccine" required>
+                        <option value="">Loading vaccines...</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="record-appointment">
+                        Completed Appointment (Optional)
+                    </label>
+                    <select id="record-appointment">
+                        <option value="">No linked appointment</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="dose-number">Dose Number</label>
+                    <input type="number" id="dose-number"
+                           min="1" step="1" value="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="vaccination-date">Vaccination Date</label>
+                    <input type="date" id="vaccination-date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="next-dose-date">Next Dose Date (Optional)</label>
+                    <input type="date" id="next-dose-date">
+                </div>
+
+                <div class="form-group">
+                    <label for="batch-number">Batch Number</label>
+                    <input type="text" id="batch-number"
+                           placeholder="Enter batch number">
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="record-notes">Notes</label>
+                    <textarea id="record-notes"
+                              placeholder="Additional vaccination notes"></textarea>
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" id="save-record-btn" class="primary-btn">
+                    Save Vaccination Record
+                </button>
+            </div>
+        </form>
+
+        <h3>Vaccination History</h3>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Patient</th>
+                        <th>Vaccine</th>
+                        <th>Dose</th>
+                        <th>Vaccination Date</th>
+                        <th>Next Dose</th>
+                        <th>Batch Number</th>
+                        <th>Notes</th>
+                    </tr>
+                </thead>
+                <tbody id="record-table">
+                    <tr><td colspan="7">Loading records...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© <span id="current-year"></span> VaxCare. Admin Panel.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+<script src="js/admin.js"></script>
+
+</body>
+</html>

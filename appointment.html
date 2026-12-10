@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | VaxCare</title>
+    <link rel="stylesheet" href="css/appointment.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">VaxCare</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <button id="logout-btn">Logout</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="page-heading">
+            <p class="eyebrow">PATIENT SERVICES</p>
+            <h1>Book Your Vaccination</h1>
+            <p>Select a vaccine and choose a convenient appointment date and time.</p>
+        </section>
+
+        <section class="booking-card">
+            <h2>Appointment Details</h2>
+
+            <div id="message" class="message" role="status"></div>
+
+            <form id="appointment-form">
+
+                <label for="vaccine">Select Vaccine</label>
+                <select id="vaccine" required>
+                    <option value="">Loading vaccines...</option>
+                </select>
+
+                <label for="appointment-date">Appointment Date</label>
+                <input
+                    type="date"
+                    id="appointment-date"
+                    required
+                >
+
+                <label for="appointment-time">Appointment Time</label>
+                <select id="appointment-time" required>
+                    <option value="">Select a time</option>
+                    <option value="09:00">09:00 AM</option>
+                    <option value="10:00">10:00 AM</option>
+                    <option value="11:00">11:00 AM</option>
+                    <option value="12:00">12:00 PM</option>
+                    <option value="14:00">02:00 PM</option>
+                    <option value="15:00">03:00 PM</option>
+                    <option value="16:00">04:00 PM</option>
+                </select>
+
+                <button type="submit" id="book-btn">
+                    Book Appointment
+                </button>
+            </form>
+        </section>
+
+        <section class="appointments-section">
+            <h2>My Appointments</h2>
+            <p class="section-description">
+                View the vaccination appointments you have booked.
+            </p>
+
+            <div id="appointment-list">
+                <p>Loading your appointments...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="current-year"></span> VaxCare. All rights reserved.</p>
+    </footer>
+
+    <!-- Load scripts in this exact order -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/appointments.js"></script>
+
+</body>
+</html>

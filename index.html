@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="VaxCare helps patients explore vaccine information, book vaccination appointments and view vaccination records.">
+
+    <title>VaxCare | Vaccination Management System</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">✚</span>
+                VaxCare
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="nav-menu">
+                ☰
+            </button>
+
+            <nav id="nav-menu">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#vaccines">Vaccines</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                <a href="login.html" class="login-link">Login</a>
+                <a href="register.html" class="register-btn">Get Started</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <div class="hero-tag">
+                        <span class="status-dot"></span>
+                        YOUR HEALTH, OUR PRIORITY
+                    </div>
+
+                    <h1>
+                        Your Vaccination Journey,
+                        <span>Made Simple.</span>
+                    </h1>
+
+                    <p>
+                        Access vaccine information, book vaccination
+                        appointments and maintain your vaccination
+                        records — all in one convenient platform.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="register.html" class="primary-btn">
+                            Create Your Account
+                            <span>→</span>
+                        </a>
+
+                        <a href="#vaccines" class="secondary-btn">
+                            Explore Vaccines
+                        </a>
+                    </div>
+
+                    <div class="hero-note">
+                        <span>✓</span>
+                        Simple appointment and record management
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+
+                    <div class="visual-decoration decoration-one"></div>
+                    <div class="visual-decoration decoration-two"></div>
+
+                    <div class="health-card">
+
+                        <div class="health-card-top">
+                            <span class="health-card-label">VAXCARE HEALTH</span>
+                            <span class="health-card-symbol">✚</span>
+                        </div>
+
+                        <div class="health-illustration">
+                            <div class="illustration-circle">
+                                <div class="medical-cross">✚</div>
+                            </div>
+                            <div class="illustration-pill pill-one"></div>
+                            <div class="illustration-pill pill-two"></div>
+                            <div class="illustration-dot dot-one"></div>
+                            <div class="illustration-dot dot-two"></div>
+                        </div>
+
+                        <div class="health-card-bottom">
+                            <div>
+                                <h2>Stay Protected</h2>
+                                <p>Stay informed. Stay vaccinated.</p>
+                            </div>
+                            <span class="shield-icon">✓</span>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-label label-top">
+                        <span>💉</span>
+                        Vaccine Information
+                    </div>
+
+                    <div class="floating-label label-bottom">
+                        <span>📅</span>
+                        Easy Appointment Booking
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Trust / Introduction Strip -->
+        <section class="intro-strip">
+            <div class="container intro-content">
+                <div>
+                    <span class="intro-icon">📅</span>
+                    <div>
+                        <h3>Easy Booking</h3>
+                        <p>Manage appointments online</p>
+                    </div>
+                </div>
+
+                <div>
+                    <span class="intro-icon">💉</span>
+                    <div>
+                        <h3>Vaccine Information</h3>
+                        <p>Explore available vaccines</p>
+                    </div>
+                </div>
+
+                <div>
+                    <span class="intro-icon">📋</span>
+                    <div>
+                        <h3>Digital Records</h3>
+                        <p>View vaccination history</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Features Section -->
+        <section class="features section-padding" id="services">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">WHAT WE OFFER</p>
+                    <h2>Healthcare Management Made Easier</h2>
+                    <p>
+                        Everything you need to manage your vaccination
+                        journey in one convenient place.
+                    </p>
+                </div>
+
+                <div class="feature-grid">
+
+                    <article class="feature-card">
+                        <div class="feature-icon icon-blue">📅</div>
+                        <span class="feature-number">01</span>
+                        <h3>Appointment Booking</h3>
+                        <p>
+                            Register for vaccination appointments
+                            and keep track of their status.
+                        </p>
+                        <a href="register.html" class="feature-link">
+                            Get started <span>→</span>
+                        </a>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon icon-green">💉</div>
+                        <span class="feature-number">02</span>
+                        <h3>Vaccine Information</h3>
+                        <p>
+                            Explore available vaccines and learn
+                            about their purpose and dose information.
+                        </p>
+                        <a href="#vaccines" class="feature-link">
+                            Explore vaccines <span>→</span>
+                        </a>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon icon-purple">📋</div>
+                        <span class="feature-number">03</span>
+                        <h3>Vaccination Records</h3>
+                        <p>
+                            Access your vaccination history and
+                            review your recorded doses.
+                        </p>
+                        <a href="login.html" class="feature-link">
+                            View records <span>→</span>
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Vaccines Section -->
+        <section class="vaccine-section section-padding" id="vaccines">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">VACCINE INFORMATION</p>
+                    <h2>Explore Available Vaccines</h2>
+                    <p>
+                        Learn about vaccines available in our
+                        demonstration catalogue.
+                    </p>
+                </div>
+
+                <!-- Vaccine cards are loaded from Supabase -->
+                <div id="vaccine-list" class="vaccine-grid">
+                    <p class="loading-message">Loading vaccines...</p>
+                </div>
+
+                <div class="vaccine-note">
+                    <span>ⓘ</span>
+                    Vaccine information is provided for general
+                    awareness. Consult a qualified healthcare
+                    professional for medical advice.
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- About Section -->
+        <section class="about section-padding" id="about">
+            <div class="container about-content">
+
+                <div class="about-visual">
+                    <div class="about-symbol">✚</div>
+                    <div class="about-small-card">
+                        <span>✓</span>
+                        <div>
+                            <strong>One convenient platform</strong>
+                            <small>Appointments and records</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <p class="eyebrow">ABOUT VAXCARE</p>
+
+                    <h2>Making Vaccination Management Simpler</h2>
+
+                    <p>
+                        VaxCare is a vaccination management platform
+                        designed to help healthcare organisations manage
+                        vaccination appointments and maintain vaccination
+                        records.
+                    </p>
+
+                    <p>
+                        Patients can explore vaccine information, book
+                        appointments and view their vaccination history
+                        through their account.
+                    </p>
+
+                    <a href="register.html" class="primary-btn">
+                        Join VaxCare <span>→</span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Call to Action -->
+        <section class="cta-section">
+            <div class="container cta-content">
+
+                <div class="cta-icon">✚</div>
+
+                <p class="eyebrow">GET STARTED WITH VAXCARE</p>
+
+                <h2>Take Control of Your Vaccination Journey</h2>
+
+                <p>
+                    Create your account to manage vaccination
+                    appointments and access your records.
+                </p>
+
+                <a href="register.html" class="cta-btn">
+                    Create Your Account <span>→</span>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                    <span>✚</span> VaxCare
+                </a>
+
+                <p>
+                    Making vaccination management easier through
+                    accessible digital healthcare services.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#vaccines">Vaccines</a>
+                <a href="#about">About Us</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Account</h3>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+                <a href="appointment.html">Appointments</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Contact</h3>
+                <p>Email: support@vaxcare.example</p>
+                <p>VaxCare Vaccination Management System</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <div class="container">
+                <p>
+                    © <span id="current-year"></span>
+                    VaxCare. All rights reserved.
+                </p>
+            </div>
+        </div>
+
+    </footer>
+
+
+    <!-- Scripts: Keep this order -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/vaccines.js"></script>
+
+</body>
+</html>

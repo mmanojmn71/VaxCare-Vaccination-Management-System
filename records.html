@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Vaccination Records | VaxCare</title>
+    <link rel="stylesheet" href="css/records.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">VaxCare</div>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="index.html">Home</a>
+            <button id="logout-btn">Logout</button>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="page-heading">
+            <h1>My Vaccination Records</h1>
+            <p>View your vaccination history and upcoming doses.</p>
+            <h3 id="patient-name">Loading...</h3>
+        </section>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>Total Doses</h3>
+                <p id="total-doses">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Vaccines Taken</h3>
+                <p id="total-vaccines">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Upcoming Doses</h3>
+                <p id="upcoming-doses">0</p>
+            </div>
+
+        </section>
+
+        <section class="records-section">
+
+            <div class="section-heading">
+                <h2>Vaccination History</h2>
+                <button id="refresh-btn">Refresh</button>
+            </div>
+
+            <div id="message"></div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Vaccine</th>
+                            <th>Dose</th>
+                            <th>Vaccination Date</th>
+                            <th>Next Dose</th>
+                            <th>Batch Number</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="records-table">
+                        <tr>
+                            <td colspan="6">Loading records...</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> VaxCare. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/records.js"></script>
+
+</body>
+</html>
